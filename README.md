@@ -3,10 +3,15 @@
 </p>
 
 <p align="center">
-  <img src="./assets/highlights.svg" width="100%" alt="141× faster face detection · 68 engineered features · 3 satellite sources · 5 models in one ensemble" />
+  <img src="./assets/highlights.svg" width="100%" alt="141× faster face detection · 99.4% car detection mAP@0.5 · 0 frameworks: diffusion in pure NumPy · 134K labelled boxes" />
 </p>
 
 <h3 align="center">✦ Featured work ✦</h3>
+
+<p align="center">
+  <a href="https://github.com/Gokucius/noise2shape"><img src="./assets/card-noise2shape.svg" width="49%" alt="noise2shape: a diffusion model from scratch in pure NumPy" /></a>
+  <a href="https://github.com/Gokucius/where2park"><img src="./assets/card-where2park.svg" width="49%" alt="where2park: free parking bay detection with YOLO26n and EfficientNet" /></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Gokucius/crop-ndvi-prediction"><img src="./assets/card-ndvi.svg" width="49%" alt="crop-ndvi-prediction" /></a>
@@ -20,7 +25,7 @@
 <h3 align="center">✦ Toolbox ✦</h3>
 
 <p align="center">
-  <img src="./assets/tech.svg" width="100%" alt="Python, scikit-learn, CatBoost, LightGBM, XGBoost, SHAP, LIME, OpenCV, Streamlit, Google Earth Engine, Pandas, NumPy, Jupyter, SQL Server, Git" />
+  <img src="./assets/tech.svg" width="100%" alt="Python, PyTorch, YOLO, EfficientNet, ONNX, scikit-learn, CatBoost, LightGBM, XGBoost, SHAP, OpenCV, Streamlit, Raspberry Pi, Google Earth Engine, Pandas, NumPy, SQL Server" />
 </p>
 
 <p align="center">
