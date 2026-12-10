@@ -74,16 +74,16 @@ class Gokucius:
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gokucius&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokucius&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=6" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gokucius&theme=tokyonight" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gokucius&theme=tokyonight" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gokucius&theme=tokyonight" width="49%" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Gokucius&theme=tokyonight&hide_border=true&background=0d1117" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gokucius&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="100%" />
 </p>
 
 <!-- Footer -->
