@@ -13,6 +13,10 @@
   <a href="https://github.com/Gokucius/face-attendance-system"><img src="./assets/card-face.svg" width="49%" alt="face-attendance-system" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/long2110d/NCKH-CHAN"><img src="./assets/card-classroom.svg" width="49%" alt="classroom-behavior: YOLO-format dataset for student and teacher behaviour detection" /></a>
+</p>
+
 <h3 align="center">✦ Toolbox ✦</h3>
 
 <p align="center">
